@@ -1,0 +1,17 @@
+---BEGIN_CHALLAN---
+CH1773143987
+10-03-2026 17:29:47
+Kharghar
+Rajesh Kumar
+MH-001
+MH01OX4398
+Car
+Amit Patil
+CH1741510423
+3
+9|No Insurance|2000
+4|No Driving License|2000
+3|Signal Jump|1000
+5000
+Pending
+---END_CHALLAN---

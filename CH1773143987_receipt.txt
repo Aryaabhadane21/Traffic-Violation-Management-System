@@ -1,0 +1,26 @@
+        TRAFFIC VIOLATION CHALLAN
+        MH Traffic
+************************************************************
+Challan ID          : CH1773143987
+Date & Time         : 10-03-2026 17:29:47
+Location            : Kharghar
+------------------------------------------------------------
+Officer Name        : Rajesh Kumar
+Badge No.           : MH-001
+------------------------------------------------------------
+Vehicle Number      : MH01OX4398
+Vehicle Type        : Car
+Owner Name          : Amit Patil
+License No.         : CH1741510423
+------------------------------------------------------------
+
+  VIOLATIONS:
+  Description                        Fine (Rs.)
+  ---------------------------------------------
+  No Insurance                       2000      
+  No Driving License                 2000      
+  Signal Jump                        1000      
+------------------------------------------------------------
+                              TOTAL FINE : Rs. 5000
+Payment Status      : Pending
+************************************************************
